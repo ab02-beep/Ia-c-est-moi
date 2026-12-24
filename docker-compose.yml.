@@ -1,0 +1,13 @@
+video-ai-app/
+├── docker-compose.yml
+├── backend/
+│   ├── requirements.txt
+│   ├── .env.example
+│   ├── db.py            # Modèle SQLAlchemy (PostgreSQL)
+│   ├── providers.py     # Interface unique (Veo, Runway, Kling, Mock)
+│   ├── moderation.py    # Modération & estimation du coût
+│   ├── ffmpeg_utils.py  # Normalisation H.264/AAC & miniature
+│   ├── worker.py        # Worker asynchrone (Redis + RQ)
+│   └── main.py          # API FastAPI (auth clé, quotas, jobs)
+└── frontend/
+    └── VideoGenerator.jsx
